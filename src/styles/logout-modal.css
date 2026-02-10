@@ -1,0 +1,65 @@
+.loOverlay{
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,.55);
+  display: grid;
+  place-items: center;
+  z-index: 9999;
+  padding: 18px;
+}
+
+.loModal{
+  width: min(820px, 92vw);
+  background: #fff;
+  border-radius: 18px;
+  box-shadow: 0 24px 60px rgba(0,0,0,.30);
+  padding: 34px 26px;
+  border: 1px solid rgba(0,0,0,.06);
+}
+
+.loTitle{
+  text-align: center;
+  font-weight: 900;
+  font-size: 22px;
+  color: #111;
+  margin-bottom: 26px;
+}
+
+.loActions{
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  margin-top: 10px;
+}
+
+.loBtn{
+  flex: 1;
+  height: 44px;
+  border-radius: 999px;
+  border: 0;
+  font-weight: 900;
+  cursor: pointer;
+  box-shadow: 0 10px 18px rgba(0,0,0,.10);
+}
+
+.loDanger{
+  background: linear-gradient(180deg, #7b0000, #4a0000);
+  color: #fff;
+}
+
+.loCancel{
+  background: #9b9b9b;
+  color: #fff;
+}
+
+.loBtn:active{
+  transform: translateY(1px);
+}
+
+
+@media (max-width: 520px){
+  .loModal{ padding: 26px 18px; }
+  .loTitle{ font-size: 18px; }
+  .loActions{ flex-direction: column; }
+  .loBtn{ width: 100%; }
+}
